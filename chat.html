@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat - Cruz Cafuné</title>
+    <link rel="stylesheet" href="css/chat.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header class="header">
+        <h1 class="header-logo">Cruz Cafune</h1>
+        <nav class="header-menu">
+            <ul class="menu-list">
+                <li class="menu-item"><a class="menu-link" href="index.html">Inicio</a></li>
+                <li class="menu-item"><a class="menu-link" href="album.html">Álbum</a></li>
+                <li class="menu-item"><a class="menu-link" href="info.html">Info</a></li>
+                <li class="menu-item"><a class="menu-link" href="reviews.html">Reseñas</a></li>
+                <li class="menu-item"><a class="menu-link" href="merch.html">Merch</a></li>
+                <li class="menu-item"><a class="menu-link" href="cesta.html"><i class="fas fa-shopping-cart"></i>Cesta</a></li>
+                <li class="menu-item"><a class="menu-link" href="chat.html">chat</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Chat Container -->
+    <div class="chat-container">
+        <!-- Header -->
+        <div class="chat-header">
+            <h1>💬 Chat de Fans</h1>
+            <p>Conecta con otros fans de Cruz Cafuné</p>
+        </div>
+
+        <!-- Username Section -->
+        <div class="username-section">
+            <div class="username-input-group">
+                <input type="text" id="usernameInput" placeholder="Escribe tu nombre de usuario..." maxlength="20">
+                <button id="setUsernameBtn">Entrar al Chat</button>
+            </div>
+        </div>
+
+        <!-- Messages Area -->
+        <div class="messages-container" id="messagesContainer">
+            <!-- Los mensajes se cargarán aquí dinámicamente -->
+        </div>
+
+        <!-- Message Input -->
+        <div class="message-input-section">
+            <div class="message-input-group">
+                <input type="text" id="messageInput" placeholder="Escribe tu mensaje..." disabled>
+                <button id="sendBtn" disabled>Enviar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>"Me muevo con Dios"</p>
+        <p>© 2025 Inspirado en Cruz Cafuné</p>
+    </footer>
+
+    <!-- Firebase SDK -->
+    <script type="module">li</script>
+    <script type="module" src="js/chat.js"></script>
+</body>
+
+</html>
